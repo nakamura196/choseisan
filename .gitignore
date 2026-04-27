@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+events/
+page_dump.html
+form_dump.html
+.claude/
+.DS_Store
+
